@@ -11,7 +11,7 @@ Copy (or symlink) the skills you want into `~/.claude/skills/` (all projects) or
 | Source | Skills | License |
 |---|---|---|
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) @ `2d22863` | animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, emil-design-eng, find-animation-opportunities, improve-animations, mobile-native, pick-ui-library, prototype, review-animations, write-swift | MIT |
-| [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) @ `f624f37` | brandkit, brutalist-skill, gpt-tasteskill, image-to-code-skill, imagegen-frontend-mobile, imagegen-frontend-web, minimalist-skill, output-skill, redesign-skill, soft-skill, stitch-skill, taste-skill, taste-skill-v1, taste-skill-v2-experimental | MIT |
+| [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) @ `f624f37` | brandkit, brutalist-skill, gpt-tasteskill, image-to-code-skill, imagegen-frontend-mobile, imagegen-frontend-web, minimalist-skill, output-skill, redesign-skill, soft-skill, stitch-skill, taste-skill | MIT |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) @ `9304afa` (`.claude/skills/impeccable`) | impeccable | Apache-2.0 |
 | [obra/superpowers](https://github.com/obra/superpowers) @ `bb92a77` | brainstorming, diagnosing-superpowers, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills | MIT |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) @ `2c60614` | karpathy-guidelines | MIT |
