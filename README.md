@@ -13,5 +13,13 @@ Copy (or symlink) the skills you want into `~/.claude/skills/` (all projects) or
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) @ `2d22863` | animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-sonner, break-ui, emil-design-eng, find-animation-opportunities, improve-animations, mobile-native, pick-ui-library, prototype, review-animations, write-swift | MIT |
 | [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) @ `f624f37` | brandkit, brutalist-skill, gpt-tasteskill, image-to-code-skill, imagegen-frontend-mobile, imagegen-frontend-web, minimalist-skill, output-skill, redesign-skill, soft-skill, stitch-skill, taste-skill, taste-skill-v1, taste-skill-v2-experimental | MIT |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) @ `9304afa` (`.claude/skills/impeccable`) | impeccable | Apache-2.0 |
+| [obra/superpowers](https://github.com/obra/superpowers) @ `bb92a77` | brainstorming, diagnosing-superpowers, dispatching-parallel-agents, executing-plans, finishing-a-development-branch, receiving-code-review, requesting-code-review, subagent-driven-development, systematic-debugging, test-driven-development, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills | MIT |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) @ `2c60614` | karpathy-guidelines | MIT |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) @ `1ecea19` | i-have-adhd | MIT |
+| [iamneilroberts/claude-skills](https://github.com/iamneilroberts/claude-skills) @ `947953f` | task-observer (originally from rebelytics/one-skill-to-rule-them-all) | CC BY 4.0 (see skill folder) |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ `365b412` | 50 marketing skills (ab-testing … video) | MIT |
+| [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) @ `8da1f03` | stop-slop | MIT |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ `56ea9cf` (`.claude/skills`) | ui-ux-pro-max, banner-design, brand, design, design-system, slides, ui-styling | MIT |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) @ `d225d41` (`packages/skills`) | remotion-best-practices, remotion-captions, remotion-create, remotion-docs, remotion-interactivity, remotion-maps, remotion-markup, remotion-multimedia, remotion-render, remotion-saas, remotion-studio, remotion-upgrade | Remotion License (see licenses/) |
 
-License texts are in [`licenses/`](licenses/). Skills are copied unmodified from the upstream commits above.
+License texts are in [`licenses/`](licenses/). Plugins and tools that can't work as plain skills are listed in [PLUGINS.md](PLUGINS.md). Skills are copied unmodified from the upstream commits above.
