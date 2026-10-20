@@ -1,11 +1,11 @@
 ---
 name: remotion-markup
 description: Content, animation and effects best practices
-version: 4.0.536
+version: 4.0.537
 ---
 
 This is guidance for writing Remotion React Markup.
-If this is not relevant, load [Remotion Best Practices](../remotion-best-practices/SKILL.md) instead.
+If this is not relevant, load Remotion Best Practices instead.
 
 ## Preserve user changes
 
@@ -28,11 +28,11 @@ Tailwind animation class will not render correctly, they need to be refactored.
 Use `Easing.bezier()` and `Easing.spring()` to customize timing.
 
 Before choosing the markup hierarchy, read
-[editable timeline structure](../remotion-interactivity/timeline-structure.md).
+editable timeline structure.
 Choose editing units first, then the tracks or shared timing boundaries they
 need. It includes a complete example with interactive components and their
 registrations. For source-editable styles, schemas, and keyframes, see
-[Remotion Interactivity](../remotion-interactivity/SKILL.md).
+Remotion Interactivity.
 
 ```tsx
 import { useCurrentFrame, useVideoConfig, Easing, interpolate, Interactive } from "remotion";
@@ -132,7 +132,7 @@ Use [sequencing](sequencing.md) to choose the timing boundary and
 
 ## Maps
 
-See [Remotion Maps](./remotion-maps/SKILL.md) if wanting to include maps in the video.
+See [Remotion Maps](./remotion-maps/REFERENCE.md) if wanting to include maps in the video.
 
 ## Text highlights and annotations
 
@@ -233,11 +233,15 @@ When needing to visualize audio (spectrum bars, waveforms, bass-reactive effects
 
 ## Maps
 
-For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load [Remotion Maps](./remotion-maps/SKILL.md).
+For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load [Remotion Maps](./remotion-maps/REFERENCE.md).
 
 ## Captions
 
-When dealing with captions or subtitles, load the [Remotion Captions](../remotion-captions/SKILL.md) skill for more information.
+When dealing with captions or subtitles, load the Remotion Captions skill for more information.
+
+## Arabic and right-to-left text
+
+For Arabic, Persian, Urdu or Hebrew text, read [arabic-text.md](arabic-text.md): set the base direction, animate by word, and split letters only in a way that keeps them joined.
 
 ## Google Fonts
 
@@ -307,9 +311,9 @@ This goes for `@remotion/*` packages, `mediabunny`, `@mediabunny/*`, `zod`, and 
 
 ## Visual checks
 
-Open the [Remotion Studio](../remotion-studio/SKILL.md) to check visual changes.
+Open the Remotion Studio to check visual changes.
 When changing timeline structure, inspect the full composition as well as any
 connected components; verify the visible layers, cut timing, and synchronized
 content.
 
-You can also use [Rendering](../remotion-render/SKILL.md) to inspect one or several frames as images.
+You can also use Rendering to inspect one or several frames as images.

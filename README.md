@@ -20,10 +20,18 @@ Copy (or symlink) the skills you want into `~/.claude/skills/` (all projects) or
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) @ `365b412` | 50 marketing skills (ab-testing … video) | MIT |
 | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) @ `8da1f03` | stop-slop | MIT |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) @ `56ea9cf` (`.claude/skills`) | ui-ux-pro-max, banner-design, brand, design, design-system, slides, ui-styling | MIT |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) @ `d225d41` (`packages/skills`) | remotion-best-practices, remotion-captions, remotion-create, remotion-docs, remotion-interactivity, remotion-maps, remotion-markup, remotion-multimedia, remotion-render, remotion-saas, remotion-studio, remotion-upgrade | Remotion License (see licenses/) |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) @ `039e8a2` (v4.0.537; previously from remotion-dev/remotion `packages/skills`) | remotion-best-practices, remotion-captions, remotion-create, remotion-docs, remotion-interactivity, remotion-maps, remotion-markup, remotion-multimedia, remotion-render, remotion-saas, remotion-studio, remotion-upgrade | Remotion License (see licenses/) |
+| [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie) @ `3c72912` | text-to-lottie | MIT |
+| [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) @ `43bd349` | video-shotcraft (124 shot recipe cards + demos; the 41 MB `assets/` audio pack and `gallery/` previews are left out — fetch them from upstream if a template build needs them) | Apache-2.0 |
+| [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) @ `51115f1` | sw-story-structure, sw-premise-theme, sw-scene-craft | MIT |
+| [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) @ `4db6964` | anidoodle | Apache-2.0 |
+| [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) @ `c1aa65e` | bang-motion | MIT |
+| [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) @ `1dcbe5e` | remotion-motion-graphics | MIT |
+| [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) @ `3c129f7` | animation-principles, beat-sync-editing, color-motion, motion-art-direction, shot-composition, motion-background | MIT |
+| [digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) @ `959e0fc` | ffmpeg | MIT |
 | [elevenlabs/skills](https://github.com/elevenlabs/skills) @ `32f48f6` | text-to-speech, sound-effects, music, speech-to-text, setup-api-key | MIT |
 | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) @ `3d83d98` | sound-pass (upstream `skills/sound-effects`, renamed to avoid clashing with ElevenLabs' `sound-effects`; only the folder and `name:` changed). Bundled `sfx/` library is CC0, see the skill's LICENSES.md | MIT |
 | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) @ `2a77533`, [explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) @ `3e2d411`, [map-animation-skills](https://github.com/iart-ai/map-animation-skills) @ `390ca98` | caption-animation, countdown-video, lower-thirds, short-form-video, diagram-animation, explainer-video, map-animation | MIT |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) @ `229022e` | vox-explainer, reel-export, animated-chart | MIT |
 
-License texts are in [`licenses/`](licenses/). Plugins and tools that can't work as plain skills are listed in [PLUGINS.md](PLUGINS.md). Skills are copied unmodified from the upstream commits above, except where a row notes a rename.
+License texts are in [`licenses/`](licenses/). Plugins and tools that can't work as plain skills are listed in [PLUGINS.md](PLUGINS.md). Skills are copied unmodified from the upstream commits above, except where a row notes a rename or omitted folders.

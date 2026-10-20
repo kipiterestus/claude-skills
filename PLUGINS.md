@@ -19,4 +19,6 @@ Run inside Claude Code:
 | Tool | What it is | Install |
 |---|---|---|
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | "Write HTML, render video" framework built for agents; its skills only work inside a HyperFrames project | See the repo README |
+| [BrokenSource/DepthFlow](https://github.com/BrokenSource/DepthFlow) | Turns a still photo into a 2.5D depth-parallax video (documentary "3D photo" moves). AGPL-3.0 tool, not a skill | `pip install depthflow` (see repo) |
+| [inference-sh/skills](https://github.com/inference-sh/skills) | Includes `youtube-thumbnail-design` (safe zones, mobile-first thumbnails). Repo has no licence file, so it is not copied here | `npx skills add https://github.com/inference-sh/skills --skill youtube-thumbnail-design` |
 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Self-hosted AI gateway/router across many providers; its skills document the OmniRoute CLI | `npm install -g omniroute` |
