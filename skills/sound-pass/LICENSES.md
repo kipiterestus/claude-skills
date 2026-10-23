@@ -131,3 +131,28 @@ Changes made: leading silence trimmed, length capped (4 s; risers 6 s; ambience 
 - **Sonniss #GameAudioGDC bundles**: royalty-free, allowed in monetised YouTube, no attribution needed. Raw redistribution and AI/ML training are not allowed, so they can't be bundled. Use them locally only. https://sonniss.com/gdc-bundle-license/
 - **YouTube Audio Library**: allowed in monetised YouTube videos, but standalone distribution is not, and it's only available inside YouTube Studio. Not bundled. https://support.google.com/youtube/answer/3376882
 - **Freesound CC-BY / CC-BY-NC sounds**: excluded. BY needs attribution handling, and NC is not commercial.
+| foley/ice/fs-342546-ice-cracking.ogg | foley-ice | 4.0 | timbreknight via Freesound (CC0; credit optional) | [source](https://freesound.org/people/timbreknight/sounds/342546/) |
+| foley/ice/fs-452645-ice-grinding-cracking-freezi.ogg | foley-ice | 4.0 | kyles via Freesound (CC0; credit optional) | [source](https://freesound.org/people/kyles/sounds/452645/) |
+| foley/ice/fs-418194-hard-glass-impact.ogg | foley-ice | 0.52 | deleted_user_3656686 via Freesound (CC0; credit optional) | [source](https://freesound.org/people/deleted_user_3656686/sounds/418194/) |
+| foley/wind/fs-146932-wind-gust.ogg | foley-wind | 4.83 | crashoverride6 via Freesound (CC0; credit optional) | [source](https://freesound.org/people/crashoverride6/sounds/146932/) |
+| foley/wind/fs-112296-desertwind1final-wav.ogg | foley-wind | 8.0 | slugzilla via Freesound (CC0; credit optional) | [source](https://freesound.org/people/slugzilla/sounds/112296/) |
+| foley/water/fs-173439-sfx-underwater.ogg | foley-water | 4.0 | Perel via Freesound (CC0; credit optional) | [source](https://freesound.org/people/Perel/sounds/173439/) |
+| foley/water/fs-539823-bubbles-001-wav.ogg | foley-water | 4.0 | ristooooo1 via Freesound (CC0; credit optional) | [source](https://freesound.org/people/ristooooo1/sounds/539823/) |
+| foley/water/fs-96125-bubbles-single2-wav.ogg | foley-water | 0.42 | BMacZero via Freesound (CC0; credit optional) | [source](https://freesound.org/people/BMacZero/sounds/96125/) |
+| foley/fire/fs-363092-fire-crackle-and-flames-002.ogg | foley-fire | 6.0 | TheWoodlandNomad via Freesound (CC0; credit optional) | [source](https://freesound.org/people/TheWoodlandNomad/sounds/363092/) |
+| foley/fire/fs-563765-fire-auto-car-on-fire.ogg | foley-fire | 6.0 | florianreichelt via Freesound (CC0; credit optional) | [source](https://freesound.org/people/florianreichelt/sounds/563765/) |
+| foley/fire/fs-181563-fire-crackling-01-wav.ogg | foley-fire | 6.0 | kingsrow via Freesound (CC0; credit optional) | [source](https://freesound.org/people/kingsrow/sounds/181563/) |
+| foley/paper/fs-214854-crumbling-paper-mp3.ogg | foley-paper | 3.0 | Bash360 via Freesound (CC0; credit optional) | [source](https://freesound.org/people/Bash360/sounds/214854/) |
+| foley/paper/fs-181773-tearing-paper4-wav.ogg | foley-paper | 0.68 | keweldog via Freesound (CC0; credit optional) | [source](https://freesound.org/people/keweldog/sounds/181773/) |
+| foley/crowd/fs-32260-smallcrowd-wav.ogg | foley-crowd | 6.0 | moxobna via Freesound (CC0; credit optional) | [source](https://freesound.org/people/moxobna/sounds/32260/) |
+| foley/crowd/fs-365132-crowd-cheering.ogg | foley-crowd | 6.0 | SoundsExciting via Freesound (CC0; credit optional) | [source](https://freesound.org/people/SoundsExciting/sounds/365132/) |
+| foley/whistle/fs-218318-referee-whistle-blow-gymnasi.ogg | foley-whistle | 1.27 | SpliceSound via Freesound (CC0; credit optional) | [source](https://freesound.org/people/SpliceSound/sounds/218318/) |
+| foley/drip/fs-177031-droplets-in-a-cave.ogg | foley-drip | 4.0 | iampagan via Freesound (CC0; credit optional) | [source](https://freesound.org/people/iampagan/sounds/177031/) |
+| foley/drip/fs-23163-drip-mp3.ogg | foley-drip | 4.0 | billy_magnum via Freesound (CC0; credit optional) | [source](https://freesound.org/people/billy_magnum/sounds/23163/) |
+| foley/bell/fs-123990-tram02-links-rechts-wav.ogg | foley-bell | 4.0 | ajvds via Freesound (CC0; credit optional) | [source](https://freesound.org/people/ajvds/sounds/123990/) |
+| foley/bell/fs-448366-tram-bell-wav.ogg | foley-bell | 4.0 | AmazingRolo via Freesound (CC0; credit optional) | [source](https://freesound.org/people/AmazingRolo/sounds/448366/) |
+| foley/construction/fs-246171-construction-soundscape.ogg | foley-construction | 6.0 | sbda via Freesound (CC0; credit optional) | [source](https://freesound.org/people/sbda/sounds/246171/) |
+| foley/construction/fs-17012-hammering-2-wav.ogg | foley-construction | 1.56 | cognito%20perceptu via Freesound (CC0; credit optional) | [source](https://freesound.org/people/cognito%20perceptu/sounds/17012/) |
+| foley/stone/fs-243699-hidden-wall-opening.ogg | foley-stone | 3.13 | ertfelda via Freesound (CC0; credit optional) | [source](https://freesound.org/people/ertfelda/sounds/243699/) |
+| foley/stone/fs-50701-chair-heavy-sliding-wav.ogg | foley-stone | 4.0 | RutgerMuller via Freesound (CC0; credit optional) | [source](https://freesound.org/people/RutgerMuller/sounds/50701/) |
+| foley/rain/fs-188655-1-minute-rain-medium.ogg | foley-rain | 8.0 | yzhamua via Freesound (CC0; credit optional) | [source](https://freesound.org/people/yzhamua/sounds/188655/) |

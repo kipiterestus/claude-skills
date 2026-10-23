@@ -80,6 +80,11 @@ The cue types map to library categories (`category_map` in the manifest):
 
 Use one sound per cue. Vary takes within a category so repeats don't sound robotic.
 
+## Story foley (`sfx/foley/`)
+Diegetic sounds for documentary shorts, all CC0 (Freesound HQ previews, licence checked per sound page; see LICENSES.md):
+`ice` (crack, glassy hit), `wind` (gust, desert bed), `water` (underwater, bubbles), `fire` (crackle, flames), `paper` (tear, crumple), `crowd` (cheer, small crowd), `whistle` (referee), `drip` (cave droplets), `bell` (tram), `construction` (site bed, hammering), `stone` (heavy drag/scrape), `rain`.
+Use them as explicit cue files for story moments (the fire in a scene, the tram in a narration) on top of the UI kit. Keep beds (wind, rain, crowd, construction) 14–20 dB under the voice in the phone band; one-shots like whistle, tear and ice crack sit where a `reveal` or `appear` would.
+
 ## 3. Beat grid, and check it
 Run `librosa.beat.beat_track`. **librosa sometimes locks onto the off-beat.** Low-pass the music below 120 Hz, plot it against the beat lines for the first 4 bars, and compare where the kicks land. If the kicks don't sit on the lines, shift the whole grid by the median offset and plot again. Show the user `beatgrid.png`.
 

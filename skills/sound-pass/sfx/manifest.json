@@ -14,7 +14,19 @@
   "success": "pop",
   "error_or_tech": "glitch",
   "hover_or_small_ui": "tick",
-  "bed": "ambience"
+  "bed": "ambience",
+  "foley_ice": "foley/ice",
+  "foley_wind": "foley/wind",
+  "foley_water": "foley/water",
+  "foley_fire": "foley/fire",
+  "foley_paper": "foley/paper",
+  "foley_crowd": "foley/crowd",
+  "foley_whistle": "foley/whistle",
+  "foley_drip": "foley/drip",
+  "foley_bell": "foley/bell",
+  "foley_construction": "foley/construction",
+  "foley_stone": "foley/stone",
+  "foley_rain": "foley/rain"
  },
  "bundled": [
   {
@@ -444,7 +456,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/click_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/click_001.ogg"
   },
   {
    "file": "click/kenney-interface-select-001.ogg",
@@ -456,7 +468,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/select_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/select_001.ogg"
   },
   {
    "file": "click/kenney-interface-select-002.ogg",
@@ -468,7 +480,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/select_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/select_002.ogg"
   },
   {
    "file": "click/kenney-interface-select-003.ogg",
@@ -480,7 +492,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/select_003.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/select_003.ogg"
   },
   {
    "file": "click/kenney-interface-tick-001.ogg",
@@ -492,7 +504,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/tick_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/tick_001.ogg"
   },
   {
    "file": "click/kenney-interface-toggle-001.ogg",
@@ -504,7 +516,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/toggle_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/toggle_001.ogg"
   },
   {
    "file": "click/kenney-interface-toggle-002.ogg",
@@ -516,7 +528,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/toggle_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/toggle_002.ogg"
   },
   {
    "file": "ui-blip/kenney-ui-rollover1.ogg",
@@ -528,7 +540,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney ui-audio pack",
    "bundled": true,
-   "original_file": "kenney_ui-audio.zip \u2192 Audio/rollover1.ogg"
+   "original_file": "kenney_ui-audio.zip → Audio/rollover1.ogg"
   },
   {
    "file": "ui-blip/kenney-ui-rollover2.ogg",
@@ -540,7 +552,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney ui-audio pack",
    "bundled": true,
-   "original_file": "kenney_ui-audio.zip \u2192 Audio/rollover2.ogg"
+   "original_file": "kenney_ui-audio.zip → Audio/rollover2.ogg"
   },
   {
    "file": "ui-blip/kenney-ui-rollover3.ogg",
@@ -552,7 +564,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney ui-audio pack",
    "bundled": true,
-   "original_file": "kenney_ui-audio.zip \u2192 Audio/rollover3.ogg"
+   "original_file": "kenney_ui-audio.zip → Audio/rollover3.ogg"
   },
   {
    "file": "ui-blip/kenney-ui-rollover4.ogg",
@@ -564,7 +576,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney ui-audio pack",
    "bundled": true,
-   "original_file": "kenney_ui-audio.zip \u2192 Audio/rollover4.ogg"
+   "original_file": "kenney_ui-audio.zip → Audio/rollover4.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-twotone1.ogg",
@@ -576,7 +588,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/twoTone1.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/twoTone1.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-twotone2.ogg",
@@ -588,7 +600,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/twoTone2.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/twoTone2.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-threetone1.ogg",
@@ -600,7 +612,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/threeTone1.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/threeTone1.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-threetone2.ogg",
@@ -612,7 +624,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/threeTone2.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/threeTone2.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-pepsound1.ogg",
@@ -624,7 +636,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/pepSound1.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/pepSound1.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-pepsound2.ogg",
@@ -636,7 +648,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/pepSound2.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/pepSound2.ogg"
   },
   {
    "file": "ui-blip/kenney-digital-pepsound3.ogg",
@@ -648,7 +660,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/pepSound3.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/pepSound3.ogg"
   },
   {
    "file": "glitch/kenney-interface-glitch-002.ogg",
@@ -660,7 +672,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/glitch_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/glitch_002.ogg"
   },
   {
    "file": "glitch/kenney-sci-computernoise-000.ogg",
@@ -672,7 +684,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney sci-fi-sounds pack",
    "bundled": true,
-   "original_file": "kenney_sci-fi-sounds.zip \u2192 Audio/computerNoise_000.ogg"
+   "original_file": "kenney_sci-fi-sounds.zip → Audio/computerNoise_000.ogg"
   },
   {
    "file": "glitch/kenney-sci-computernoise-001.ogg",
@@ -684,7 +696,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney sci-fi-sounds pack",
    "bundled": true,
-   "original_file": "kenney_sci-fi-sounds.zip \u2192 Audio/computerNoise_001.ogg"
+   "original_file": "kenney_sci-fi-sounds.zip → Audio/computerNoise_001.ogg"
   },
   {
    "file": "glitch/kenney-sci-computernoise-002.ogg",
@@ -696,7 +708,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney sci-fi-sounds pack",
    "bundled": true,
-   "original_file": "kenney_sci-fi-sounds.zip \u2192 Audio/computerNoise_002.ogg"
+   "original_file": "kenney_sci-fi-sounds.zip → Audio/computerNoise_002.ogg"
   },
   {
    "file": "impact/kenney-impact-impactpunch-heavy-000.ogg",
@@ -708,7 +720,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney impact-sounds pack",
    "bundled": true,
-   "original_file": "kenney_impact-sounds.zip \u2192 Audio/impactPunch_heavy_000.ogg"
+   "original_file": "kenney_impact-sounds.zip → Audio/impactPunch_heavy_000.ogg"
   },
   {
    "file": "impact/kenney-impact-impactpunch-heavy-001.ogg",
@@ -720,7 +732,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney impact-sounds pack",
    "bundled": true,
-   "original_file": "kenney_impact-sounds.zip \u2192 Audio/impactPunch_heavy_001.ogg"
+   "original_file": "kenney_impact-sounds.zip → Audio/impactPunch_heavy_001.ogg"
   },
   {
    "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
@@ -732,7 +744,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney impact-sounds pack",
    "bundled": true,
-   "original_file": "kenney_impact-sounds.zip \u2192 Audio/impactSoft_heavy_000.ogg"
+   "original_file": "kenney_impact-sounds.zip → Audio/impactSoft_heavy_000.ogg"
   },
   {
    "file": "impact/kenney-impact-impactsoft-heavy-001.ogg",
@@ -744,7 +756,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney impact-sounds pack",
    "bundled": true,
-   "original_file": "kenney_impact-sounds.zip \u2192 Audio/impactSoft_heavy_001.ogg"
+   "original_file": "kenney_impact-sounds.zip → Audio/impactSoft_heavy_001.ogg"
   },
   {
    "file": "impact/kenney-sci-lowfrequency-explosion-000.ogg",
@@ -756,7 +768,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney sci-fi-sounds pack",
    "bundled": true,
-   "original_file": "kenney_sci-fi-sounds.zip \u2192 Audio/lowFrequency_explosion_000.ogg"
+   "original_file": "kenney_sci-fi-sounds.zip → Audio/lowFrequency_explosion_000.ogg"
   },
   {
    "file": "impact/kenney-sci-lowfrequency-explosion-001.ogg",
@@ -768,7 +780,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney sci-fi-sounds pack",
    "bundled": true,
-   "original_file": "kenney_sci-fi-sounds.zip \u2192 Audio/lowFrequency_explosion_001.ogg"
+   "original_file": "kenney_sci-fi-sounds.zip → Audio/lowFrequency_explosion_001.ogg"
   },
   {
    "file": "ding/kenney-interface-confirmation-001.ogg",
@@ -780,7 +792,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/confirmation_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/confirmation_001.ogg"
   },
   {
    "file": "ding/kenney-interface-confirmation-002.ogg",
@@ -792,7 +804,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/confirmation_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/confirmation_002.ogg"
   },
   {
    "file": "ding/kenney-interface-confirmation-003.ogg",
@@ -804,7 +816,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/confirmation_003.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/confirmation_003.ogg"
   },
   {
    "file": "ding/kenney-interface-bong-001.ogg",
@@ -816,7 +828,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/bong_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/bong_001.ogg"
   },
   {
    "file": "ding/kenney-interface-glass-001.ogg",
@@ -828,7 +840,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/glass_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/glass_001.ogg"
   },
   {
    "file": "ding/kenney-interface-glass-002.ogg",
@@ -840,7 +852,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/glass_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/glass_002.ogg"
   },
   {
    "file": "pop/kenney-interface-drop-001.ogg",
@@ -852,7 +864,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/drop_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/drop_001.ogg"
   },
   {
    "file": "pop/kenney-interface-drop-002.ogg",
@@ -864,7 +876,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/drop_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/drop_002.ogg"
   },
   {
    "file": "pop/kenney-interface-drop-003.ogg",
@@ -876,7 +888,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/drop_003.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/drop_003.ogg"
   },
   {
    "file": "pop/kenney-interface-pluck-001.ogg",
@@ -888,7 +900,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/pluck_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/pluck_001.ogg"
   },
   {
    "file": "pop/kenney-interface-pluck-002.ogg",
@@ -900,7 +912,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/pluck_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/pluck_002.ogg"
   },
   {
    "file": "pop/kenney-interface-maximize-001.ogg",
@@ -912,7 +924,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/maximize_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/maximize_001.ogg"
   },
   {
    "file": "pop/kenney-interface-maximize-002.ogg",
@@ -924,7 +936,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/maximize_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/maximize_002.ogg"
   },
   {
    "file": "transition/kenney-interface-maximize-005.ogg",
@@ -937,7 +949,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/maximize_005.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/maximize_005.ogg"
   },
   {
    "file": "transition/kenney-interface-maximize-006.ogg",
@@ -950,7 +962,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/maximize_006.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/maximize_006.ogg"
   },
   {
    "file": "transition/kenney-interface-minimize-001.ogg",
@@ -963,7 +975,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/minimize_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/minimize_001.ogg"
   },
   {
    "file": "transition/kenney-interface-minimize-002.ogg",
@@ -976,7 +988,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/minimize_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/minimize_002.ogg"
   },
   {
    "file": "transition/kenney-interface-scroll-001.ogg",
@@ -989,7 +1001,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/scroll_001.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/scroll_001.ogg"
   },
   {
    "file": "transition/kenney-interface-scroll-002.ogg",
@@ -1002,7 +1014,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney interface-sounds pack",
    "bundled": true,
-   "original_file": "kenney_interface-sounds.zip \u2192 Audio/scroll_002.ogg"
+   "original_file": "kenney_interface-sounds.zip → Audio/scroll_002.ogg"
   },
   {
    "file": "riser/kenney-digital-phaserup1.ogg",
@@ -1014,7 +1026,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/phaserUp1.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/phaserUp1.ogg"
   },
   {
    "file": "riser/kenney-digital-phaserup2.ogg",
@@ -1026,7 +1038,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/phaserUp2.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/phaserUp2.ogg"
   },
   {
    "file": "riser/kenney-digital-phaserup3.ogg",
@@ -1038,7 +1050,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/phaserUp3.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/phaserUp3.ogg"
   },
   {
    "file": "riser/kenney-digital-powerup1.ogg",
@@ -1050,7 +1062,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/powerUp1.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/powerUp1.ogg"
   },
   {
    "file": "riser/kenney-digital-powerup2.ogg",
@@ -1062,7 +1074,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/powerUp2.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/powerUp2.ogg"
   },
   {
    "file": "riser/kenney-digital-powerup3.ogg",
@@ -1074,7 +1086,7 @@
    "attribution": "Kenney (kenney.nl), CC0; credit optional",
    "note": "Kenney digital-audio pack",
    "bundled": true,
-   "original_file": "kenney_digital-audio.zip \u2192 Audio/powerUp3.ogg"
+   "original_file": "kenney_digital-audio.zip → Audio/powerUp3.ogg"
   },
   {
    "file": "whoosh/fs830856.ogg",
@@ -1217,6 +1229,306 @@
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "attribution": "BaggoNotes via Freesound (CC0; credit given voluntarily)",
    "note": "Points_Tick2 by BaggoNotes",
+   "bundled": true
+  },
+  {
+   "file": "foley/ice/fs-342546-ice-cracking.ogg",
+   "category": "foley-ice",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/timbreknight/sounds/342546/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "timbreknight via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Ice cracking'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/ice/fs-452645-ice-grinding-cracking-freezi.ogg",
+   "category": "foley-ice",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/kyles/sounds/452645/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "kyles via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('ice grinding cracking freezing designed.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/ice/fs-418194-hard-glass-impact.ogg",
+   "category": "foley-ice",
+   "duration_s": 0.52,
+   "length": "short",
+   "source_url": "https://freesound.org/people/deleted_user_3656686/sounds/418194/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "deleted_user_3656686 via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Hard Glass Impact'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/wind/fs-146932-wind-gust.ogg",
+   "category": "foley-wind",
+   "duration_s": 4.83,
+   "length": "long",
+   "source_url": "https://freesound.org/people/crashoverride6/sounds/146932/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "crashoverride6 via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Wind Gust'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/wind/fs-112296-desertwind1final-wav.ogg",
+   "category": "foley-wind",
+   "duration_s": 8.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/slugzilla/sounds/112296/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "slugzilla via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('desertwind1FINAL.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/water/fs-173439-sfx-underwater.ogg",
+   "category": "foley-water",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/Perel/sounds/173439/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "Perel via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('SFX_UnderWater'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/water/fs-539823-bubbles-001-wav.ogg",
+   "category": "foley-water",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/ristooooo1/sounds/539823/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "ristooooo1 via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Bubbles 001.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/water/fs-96125-bubbles-single2-wav.ogg",
+   "category": "foley-water",
+   "duration_s": 0.42,
+   "length": "short",
+   "source_url": "https://freesound.org/people/BMacZero/sounds/96125/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "BMacZero via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Bubbles_Single2.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/fire/fs-363092-fire-crackle-and-flames-002.ogg",
+   "category": "foley-fire",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/TheWoodlandNomad/sounds/363092/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "TheWoodlandNomad via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Fire Crackle and Flames 002'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/fire/fs-563765-fire-auto-car-on-fire.ogg",
+   "category": "foley-fire",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/florianreichelt/sounds/563765/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "florianreichelt via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Fire Auto - car on fire'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/fire/fs-181563-fire-crackling-01-wav.ogg",
+   "category": "foley-fire",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/kingsrow/sounds/181563/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "kingsrow via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Fire Crackling 01.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/paper/fs-214854-crumbling-paper-mp3.ogg",
+   "category": "foley-paper",
+   "duration_s": 3.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/Bash360/sounds/214854/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "Bash360 via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('crumbling Paper.mp3'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/paper/fs-181773-tearing-paper4-wav.ogg",
+   "category": "foley-paper",
+   "duration_s": 0.68,
+   "length": "short",
+   "source_url": "https://freesound.org/people/keweldog/sounds/181773/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "keweldog via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('tearing paper4.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/crowd/fs-32260-smallcrowd-wav.ogg",
+   "category": "foley-crowd",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/moxobna/sounds/32260/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "moxobna via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('smallcrowd.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/crowd/fs-365132-crowd-cheering.ogg",
+   "category": "foley-crowd",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/SoundsExciting/sounds/365132/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "SoundsExciting via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Crowd Cheering'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/whistle/fs-218318-referee-whistle-blow-gymnasi.ogg",
+   "category": "foley-whistle",
+   "duration_s": 1.27,
+   "length": "short",
+   "source_url": "https://freesound.org/people/SpliceSound/sounds/218318/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "SpliceSound via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Referee whistle blow, gymnasium.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/drip/fs-177031-droplets-in-a-cave.ogg",
+   "category": "foley-drip",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/iampagan/sounds/177031/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "iampagan via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Droplets in a cave'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/drip/fs-23163-drip-mp3.ogg",
+   "category": "foley-drip",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/billy_magnum/sounds/23163/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "billy_magnum via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('drip.mp3'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/bell/fs-123990-tram02-links-rechts-wav.ogg",
+   "category": "foley-bell",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/ajvds/sounds/123990/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "ajvds via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Tram02 links rechts.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/bell/fs-448366-tram-bell-wav.ogg",
+   "category": "foley-bell",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/AmazingRolo/sounds/448366/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "AmazingRolo via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('tram bell.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/construction/fs-246171-construction-soundscape.ogg",
+   "category": "foley-construction",
+   "duration_s": 6.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/sbda/sounds/246171/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "sbda via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Construction Soundscape'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/construction/fs-17012-hammering-2-wav.ogg",
+   "category": "foley-construction",
+   "duration_s": 1.56,
+   "length": "long",
+   "source_url": "https://freesound.org/people/cognito%20perceptu/sounds/17012/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "cognito%20perceptu via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('hammering 2.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/stone/fs-243699-hidden-wall-opening.ogg",
+   "category": "foley-stone",
+   "duration_s": 3.13,
+   "length": "short",
+   "source_url": "https://freesound.org/people/ertfelda/sounds/243699/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "ertfelda via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Hidden Wall Opening'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/stone/fs-50701-chair-heavy-sliding-wav.ogg",
+   "category": "foley-stone",
+   "duration_s": 4.0,
+   "length": "short",
+   "source_url": "https://freesound.org/people/RutgerMuller/sounds/50701/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "RutgerMuller via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('Chair Heavy Sliding.wav'), verified 2026-10-23",
+   "bundled": true
+  },
+  {
+   "file": "foley/rain/fs-188655-1-minute-rain-medium.ogg",
+   "category": "foley-rain",
+   "duration_s": 8.0,
+   "length": "long",
+   "source_url": "https://freesound.org/people/yzhamua/sounds/188655/",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "yzhamua via Freesound (CC0; credit optional)",
+   "note": "Freesound HQ preview of a CC0 sound ('1 Minute Rain (Medium)'), verified 2026-10-23",
    "bundled": true
   }
  ],
