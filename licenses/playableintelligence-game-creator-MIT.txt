@@ -1,0 +1,6 @@
+Skills game-designer, game-assets, game-qa, improve-game, review-game (and the helper scripts bundled
+in game-qa/scripts and game-assets/scripts) come from https://github.com/playableintelligence/game-creator
+@ 4e64b83. Each SKILL.md declares `license: MIT` (author: OpusGameLabs); the repository has no
+top-level LICENSE file. MIT License terms apply: permission is granted, free of charge, to use, copy,
+modify, merge, publish, distribute, sublicense and/or sell copies, provided this notice is included.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
