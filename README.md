@@ -27,6 +27,7 @@ Copy (or symlink) the skills you want into `~/.claude/skills/` (all projects) or
 | [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle) @ `4db6964` | anidoodle | Apache-2.0 |
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) @ `c1aa65e` | bang-motion | MIT |
 | [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) @ `1dcbe5e` | remotion-motion-graphics | MIT |
+| [Ashad001/remotion-transitions](https://github.com/Ashad001/remotion-transitions) @ `2bf1588` | remotion-transitions | MIT |
 | [iart-ai/motion-design-skills](https://github.com/iart-ai/motion-design-skills) @ `3c129f7` | animation-principles, beat-sync-editing, color-motion, motion-art-direction, shot-composition, motion-background | MIT |
 | [digitalsamba/claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) @ `959e0fc` | ffmpeg, remotion (toolkit extensions; the repo-root `lib/transitions` and `lib/components` it references are bundled inside `skills/remotion/lib/`) | MIT |
 | [elevenlabs/skills](https://github.com/elevenlabs/skills) @ `32f48f6` | text-to-speech, sound-effects, music, speech-to-text, setup-api-key | MIT |
