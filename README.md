@@ -38,6 +38,12 @@ Copy (or symlink) the skills you want into `~/.claude/skills/` (all projects) or
 | [colyseus/skill](https://github.com/colyseus/skill) @ `9e3ce13` | colyseus (Colyseus 0.18 rooms, Schema sync, reconnection, matchmaking) | MIT |
 | [Gamezxz/pixel-art-studio](https://github.com/Gamezxz/pixel-art-studio) @ `f8c2466` | pixel-art-studio (the `docs/` website folder is left out) | MIT |
 | [playableintelligence/game-creator](https://github.com/playableintelligence/game-creator) @ `4e64b83` | game-designer, game-assets, game-qa, improve-game, review-game (repo-root helper scripts they call are bundled in `game-qa/scripts/` and `game-assets/scripts/`) | MIT (per SKILL.md frontmatter) |
+| [emalorenzo/three-agent-skills](https://github.com/emalorenzo/three-agent-skills) @ `f950f95` | three-best-practices (three.js performance rules, incl. mobile) | MIT (per SKILL.md frontmatter) |
+| [0xDarkMatter/claude-mods](https://github.com/0xDarkMatter/claude-mods) @ `82f5d0a` | threejs-ops (app/game-scale three.js: instancing, LOD, disposal, asset pipeline) | MIT |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) @ `5cc17cf` | multiplayer (networking architecture and sync principles) | MIT |
+| [HermeticOrmus/claude-code-game-development](https://github.com/HermeticOrmus/claude-code-game-development) @ `b0d3bbf` | multiplayer-networking, ethical-monetization-patterns | MIT |
+| [mvvthw/roblox-claude-skills](https://github.com/mvvthw/roblox-claude-skills) @ `693a06d` | roblox-economy (engine-neutral design ideas; code examples are Luau) | MIT |
+| [AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills) @ `a3a7b94` | roblox-economy-balancing, roblox-liveops-roadmap, roblox-retention-monetization, roblox-security-economy, roblox-social-systems, roblox-admin-tools-observability (design guidance applies to any online game) | MIT |
 | (own, written in this repo) | shorts-safe-zone (YouTube Shorts / Reels safe area constants, Studio guide overlay, render-time text audit and checked contact sheets for Remotion) | MIT |
 
 License texts are in [`licenses/`](licenses/). Plugins and tools that can't work as plain skills are listed in [PLUGINS.md](PLUGINS.md). Skills are copied unmodified from the upstream commits above, except where a row notes a rename or omitted folders.
